@@ -1,0 +1,61 @@
+{
+    "categories": {
+      "New Asset Request": [
+        "Adaptor", "Bag", "SSD", "Monitor", "Cable", "Data Card",
+        "Desktop", "HDD", "Keyboard", "Laptop", "Mouse", "RAM"
+      ],
+      "Return Asset Request": [
+        "Adaptor", "Bag", "SSD", "Monitor", "Cable", "Data Card",
+        "Desktop", "HDD", "Keyboard", "Laptop", "Mouse", "RAM"
+      ],
+      "Application Access Request": [
+        "EAAGaanaEditors", "EAAIndiatimeseditors", "EAAFilmipop",
+        "EAATorqusUsers", "ilntech.r", "EAAInstroUsers", "EAAETengagement",
+        "EAA.ETUItech", "etmoneyimseaa", "etmoney.crmeaa", "EAASAportalUsers",
+        "EAAIdiva", "EAAMenXPEditors", "EAANewsdbUsers", "EAAWhatsHotEditors",
+        "EAAETPortfolioEditors", "EAAETB2BUsers", "EAAGrowthrxUsers"
+      ],
+      "Security Alert": ["Other"],
+      "MS Office Access Request": ["Gsuit", "Auto"],
+      "Email Request": ["Gsuit", "Auto"],
+      "Physical Damage": [
+        "Screen Damage", "Base Panel Damage", "Hinge Damage",
+        "Keyboard Key Popped Out"
+      ],
+      "Liquid Damage": [
+        "Base Panel Damage", "Keyboard/Touchpad Damage"
+      ],
+      "Hardware Problem": [
+        "Screen Flickering", "Keyboard Keys Not Working",
+        "Touchpad Not Responding", "Charging Port Issue",
+        "Charger Issue", "Battery Issue", "Wifi Card Issue", "Other"
+      ],
+      "Laptop/Desktop Problem": [
+        "Battery", "Configuration", "Domain Rejoin", "File Server Mapped",
+        "Hardware Issue", "Login Issue", "Monitor Issues",
+        "RAM Upgrade", "Slowness", "Other"
+      ],
+      "Internet Problem": [
+        "Browser Issue", "Wi-Fi Issue", "Speed Issue", "Other"
+      ],
+      "Printer Problem": [
+        "Driver Installation", "Printer Configuration Issue",
+        "Paper Jam Issue", "Other"
+      ],
+      "Mail Problem": [
+        "Login Issue", "2SV Issue", "Backup Code", "Other"
+      ],
+      "Applications Problem": [
+        "Installation", "Applications Not Working", "OS Installation", "Other"
+      ],
+      "Network Access Request": [
+        "BASIC_ACCESS", "EDITOR_ACCESS", "FINANCE_ACCESS", "DEVELOPER_ACCESS"
+      ],
+      "Admin Access Request": [
+        "Local Admin Rights", "ADMIN_ACCESS"
+      ],
+      "VPN Access Request": [
+        "NON_PCI_VPN_ACCESS", "PCI_VPN_ACCESS", "WEB_VPN_ACCESS"
+      ]
+    }
+  }

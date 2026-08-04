@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+google-genai 
+langgraph
+pymongo
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+email-validator
+redis
+streamlit
+
+
